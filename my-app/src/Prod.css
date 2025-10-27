@@ -1,0 +1,52 @@
+#one{
+ display: flex;
+ flex-wrap:wrap;
+ gap:80px;
+ margin:30px
+}
+
+#two{
+    height: 110px;
+    width:130px;
+    background-color: aliceblue;
+    margin: 15px;
+   cursor:pointer;
+    text-align: center;
+   padding: 5px;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+}
+
+#Page{
+    text-align: right;
+   padding-top: 30px;
+   
+}
+
+input{
+    width:200px;
+    height: 20px;
+   
+}
+#sort{
+     background-color:rgb(255, 252, 171);
+   border-radius: 20px;
+   width: 60px;
+   height: 30px;
+}
+button{
+    cursor: pointer;
+}
+
+#main{
+    text-align: center;
+    padding-top: 30px;
+    background-image: url('https://www.pngmart.com/files/11/Shopping-PNG-Background-Image.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width:100% ;
+}
